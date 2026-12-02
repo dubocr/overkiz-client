@@ -294,7 +294,7 @@ export default class OverkizClient extends EventEmitter {
         const devices = data.map((device) => Object.assign(new Device(), device));
         let lastMainDevice: Device | null = null;
         let lastDevice: Device | null = null;
-        let lastSubDevices: Array<Device>;
+        let lastSubDevices: Array<Device> = [];
         const physicalDevices = new Array<Device>();
         devices.forEach((device) => {
             if (this.devices[device.deviceURL]) {
